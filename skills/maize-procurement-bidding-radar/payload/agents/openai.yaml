@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "玉米采购招投标商机雷达"
+display_name_en: "Maize Procurement Bidding Radar"
+short_description: "查饲料与加工用玉米采购、竞价与供应商入围商机"
+description: "面向玉米贸易、烘干收储、饲料养殖与深加工企业发现原料玉米采购线索；覆盖饲用与加工用玉米的招标、竞价采购、询价、竞争性谈判、挂牌与订单收购、框架协议与供应商入围，含水分容重霉变粒等质量指标与折干计价、到厂到站交货；默认查全国近30个自然日第1页，排除玉米种子、储备粮轮入与轮出竞价、淀粉酒精等产品销售、烘干与仓储设备、运输仓储服务、鲜食玉米与食品配送，分析默认近6个月有限样本。"
+default_prompt: "使用 $maize-procurement-bidding-radar 查询玉米采购商机，并保留用途与品质指标、数量与计量口径、采购方式、交货地与交货期、折干计价与结算条件、阶段的核验状态。"
+examples_zh:
+  - "查全国近30天玉米采购与竞价采购公告，先看第1页。"
+  - "查山东、河南、吉林饲料厂与淀粉企业的原料玉米招标和供应商入围。"
+  - "分析近6个月饲用玉米采购，说明水分容重指标、折干计价和交货口径。"
+examples_en:
+  - "Find nationwide corn procurement and auction procurement notices from the past 30 days, starting with page one."
+  - "Find feed mill and starch processor corn tenders and supplier shortlists in Shandong, Henan and Jilin."
+  - "Analyze six months of feed corn procurement, stating moisture and test weight terms, dry-matter pricing and delivery bases."
+interface:
+  display_name: "玉米采购招投标商机雷达"
+  short_description: "查饲料与加工用玉米采购、竞价与供应商入围商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $maize-procurement-bidding-radar 查询玉米采购商机。"
